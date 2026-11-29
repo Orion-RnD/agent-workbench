@@ -1,0 +1,35 @@
+# Python noise
+__pycache__/
+*.py[cod]
+
+# Run history and job records
+.agent-work/
+**/.agent-work/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+examples/runs/
+examples/latest-demo.json
+briefs/
+evidence/
+backups/
+contract.*.json
+!contract.example.json
+
+# Local install and review records, not part of the project
+setup-backups/
+setup-contract.json
+setup-receipt.md
+security-review-receipt.md
+security-review/
+.validation-deps/
+
+# Secrets and system noise
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store

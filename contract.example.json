@@ -1,0 +1,24 @@
+{
+  "objective": "Create a checked example result",
+  "scope": [
+    "result.json"
+  ],
+  "constraints": [
+    "Keep work inside this project."
+  ],
+  "acceptance": [
+    {
+      "id": "result",
+      "type": "json_equals",
+      "path": "result.json",
+      "value": {
+        "ok": true
+      }
+    }
+  ],
+  "budgets": {
+    "max_actions": 50,
+    "max_seconds": 3600,
+    "max_attempts": 3
+  }
+}
